@@ -36,6 +36,6 @@ Coût TTC, revente du surplus et rentabilité, calculés à partir de votre fact
 
 <div align="center">
 
-**[solairesim.com](https://solairesim.com)** · [Guides](https://solairesim.com/guides) · [Espace pro](https://solairesim.com/pro) · [Contact](https://solairesim.com/contact.html) · [X](https://x.com/SolaireSim_com) · [LinkedIn](https://www.linkedin.com/company/solairesim/) · [Facebook](https://www.facebook.com/SolaireSim) · [Instagram](https://www.instagram.com/solairesim_com/) · [YouTube](https://www.youtube.com/@solairesim_com)
+**[solairesim.com](https://solairesim.com)** · [Guides](https://solairesim.com/guides) · [Espace pro](https://solairesim.com/pro) · [Contact](https://solairesim.com/contact.html) · [X](https://x.com/SolaireSim_com) · [LinkedIn](https://www.linkedin.com/company/solairesim/) · [Facebook](https://www.facebook.com/SolaireSim) · [Instagram](https://www.instagram.com/solairesim_com/) · [YouTube](https://www.youtube.com/@solairesim_com) · [Pinterest](https://www.pinterest.com/solairesim_com/)
 
 </div>
